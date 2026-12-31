@@ -1,0 +1,13 @@
+# Generated from project.yml by `xcodegen generate`
+*.xcodeproj/
+
+.build/
+DerivedData/
+xcuserdata/
+.DS_Store
+
+# Your own footage stays out of git; only the two test patterns are tracked.
+*.mp4
+*.mov
+!App/Samples/dome-master-test.mp4
+!App/Samples/equirect-test.mp4

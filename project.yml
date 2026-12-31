@@ -1,0 +1,27 @@
+# XcodeGen spec. `xcodegen generate` writes DomePreview.xcodeproj.
+name: DomePreview
+options:
+  deploymentTarget:
+    visionOS: "26.0"
+packages:
+  DomeCore:
+    path: DomeCore
+targets:
+  DomePreview:
+    type: application
+    platform: visionOS
+    sources: [App]
+    dependencies:
+      - package: DomeCore
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_CFBundleDisplayName: Dome Preview
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: "YES"
+        # To run on a headset, set your own bundle identifier here and add
+        # DEVELOPMENT_TEAM with your Apple team ID.
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.DomePreview
+    scheme: {}
