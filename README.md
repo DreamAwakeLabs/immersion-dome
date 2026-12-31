@@ -104,4 +104,4 @@ This is a viewer for finished video. It doesn't create, stitch, convert or upsca
 
 ## License
 
-No license has been chosen yet, so all rights are reserved for now.
+[Apache License 2.0](LICENSE)
