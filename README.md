@@ -2,6 +2,8 @@
 
 Dome Preview is a dome simulator for Apple Vision Pro. Stand inside a virtual fulldome theatre and watch your video on the dome at real scale, as a seated audience would see it. Use it to judge framing, tilt and sightlines before a show reaches a venue.
 
+> **Part of the Dream Awake Labs ecosystem.** This open source viewer is one of a set of immersive tools made by [Dream Awake Labs](https://dreamawakelabs.com). It only plays finished video. The 360 content it was built for is produced on our platform, with a proprietary content pipeline for making immersive films for domes. That pipeline isn't part of this repository.
+
 It plays two kinds of video from a local file:
 
 - **Dome master:** a square fisheye frame, the usual fulldome delivery format.
